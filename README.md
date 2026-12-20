@@ -14,17 +14,6 @@
 
 Распакуйте архив и откройте `index.html` в современном браузере. Внешние ссылки ведут на официальные ресурсы ГУАП; для загрузки веб-шрифтов требуется подключение к интернету.
 
-## Публикация через GitHub Pages
-
-1. Создайте новый репозиторий GitHub, например `guap-digital-portal`.
-2. Загрузите **содержимое этой папки** в корень репозитория: `index.html`, `assets/`, `README.md` и `.nojekyll`.
-3. Откройте **Settings → Pages**.
-4. В блоке **Build and deployment** выберите **Deploy from a branch**.
-5. Укажите ветку `main` и папку `/ (root)`, затем нажмите **Save**.
-6. После завершения публикации адрес сайта появится в разделе Pages. Публичный адрес зависит от имени аккаунта и репозитория.
-
-Официальная инструкция: https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site
-
 ## Официальные ресурсы ГУАП, на которые ведут ссылки
 
 - Интегрированная среда обучения: https://guap.ru/it/system/iso
